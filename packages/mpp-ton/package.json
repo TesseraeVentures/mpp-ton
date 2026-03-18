@@ -1,0 +1,45 @@
+{
+  "name": "@tesserae/mpp-ton",
+  "version": "0.1.0",
+  "description": "TON blockchain payment method for the Machine Payments Protocol (MPP)",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./client": "./dist/client.js",
+    "./server": "./dist/server.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@ton/ton": "^15.0.0",
+    "@ton/core": "^0.60.0",
+    "@ton/crypto": "^3.3.0",
+    "mppx": "*",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "keywords": [
+    "mpp",
+    "ton",
+    "payments",
+    "machine-payments",
+    "blockchain",
+    "crypto",
+    "ai-agents"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tesserae-labs/mpp-ton"
+  }
+}

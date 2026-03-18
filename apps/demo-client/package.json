@@ -1,0 +1,20 @@
+{
+  "name": "mpp-ton-demo-client",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@tesserae/mpp-ton": "*",
+    "mppx": "*",
+    "@ton/ton": "^15.0.0",
+    "@ton/crypto": "^3.3.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.7.0"
+  }
+}

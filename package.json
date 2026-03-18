@@ -1,0 +1,19 @@
+{
+  "name": "@tesserae/mpp-ton-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "demo:server": "npm run start --workspace=apps/demo-server",
+    "demo:client": "npm run start --workspace=apps/demo-client"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0"
+  }
+}
