@@ -1,0 +1,13 @@
+{
+  "name": "@tesserae/mpp-middleware",
+  "version": "0.1.0",
+  "description": "Drop-in middleware to make any API payable via Machine Payments Protocol on TON",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["mpp", "ton", "payments", "machine-payments", "middleware", "api-monetization"],
+  "license": "MIT"
+}

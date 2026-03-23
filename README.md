@@ -2,7 +2,7 @@
 
 > **TON blockchain payment method for the [Machine Payments Protocol](https://mpp.dev) (MPP)**
 
-Enable AI agents to pay for services using TON native coins or Jettons. Built for the **Tesserae GPU Hackathon** (March 2026).
+Enable AI agents to pay for services using TON native coins or Jettons. Built for the **TON AI Hackathon** (March 2026) — Agent Infrastructure Track.
 
 [![MPP](https://img.shields.io/badge/protocol-MPP-blue)](https://mpp.dev)
 [![TON](https://img.shields.io/badge/blockchain-TON-0098EA)](https://ton.org)
